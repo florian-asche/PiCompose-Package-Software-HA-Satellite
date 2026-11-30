@@ -1,3 +1,9 @@
+picompose-software-ha-satellite (0.7.0) trixie; urgency=medium
+
+  * Bump the minor-and-patch group with 4 updates (#22)
+
+ -- Florian Asche <github@florian-asche.de>  Mon, 30 Nov 2026 00:29:16 +0000
+
 picompose-software-ha-satellite (0.6.1) trixie; urgency=medium
 
   * Ignore .env files in all directories (#24)
