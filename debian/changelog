@@ -1,3 +1,9 @@
+picompose-software-ha-satellite (0.8.0) trixie; urgency=medium
+
+  * Sync the lva project with docker-compose.yml and .env.example of linux-voice-assistant (#25)
+
+ -- Florian Asche <github@florian-asche.de>  Mon, 30 Nov 2026 22:18:17 +0000
+
 picompose-software-ha-satellite (0.7.0) trixie; urgency=medium
 
   * Bump the minor-and-patch group with 4 updates (#22)
