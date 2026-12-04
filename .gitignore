@@ -11,3 +11,4 @@ debian/files
 debian/picompose-software-ha-satellite/
 debian/debhelper-build-stamp
 out/
+.env
